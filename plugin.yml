@@ -1,0 +1,4 @@
+name: FreeLunge
+version: 1.0
+main: me.creemboo.freelunge.FreeLunge
+api-version: '26.3'
